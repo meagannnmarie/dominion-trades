@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+:root {
+  --matte-black: #050505;
+  --charcoal: #111111;
+  --charcoal-2: #17171a;
+  --gold: #d4af37;
+  --gold-soft: #e8cd7a;
+  --white: #f8f8f8;
+  --emerald: #00c853;
+  --line: rgba(248, 248, 248, 0.08);
+  --line-strong: rgba(248, 248, 248, 0.14);
+}
+
+@theme inline {
+  --color-matte-black: var(--matte-black);
+  --color-charcoal: var(--charcoal);
+  --color-charcoal-2: var(--charcoal-2);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-cream: var(--white);
+  --color-emerald: var(--emerald);
+  --color-line: var(--line);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-geist-sans);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--matte-black);
+  color: var(--white);
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
+
+.glass {
+  background: rgba(17, 17, 17, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--line);
+}
+
+.glass-strong {
+  background: rgba(17, 17, 17, 0.78);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--line-strong);
+}
+
+.glow-gold {
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.25), 0 20px 60px -20px rgba(212, 175, 55, 0.35);
+}
+
+.glow-gold-hover {
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.glow-gold-hover:hover {
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.4), 0 24px 70px -18px rgba(212, 175, 55, 0.45);
+  transform: translateY(-4px);
+}
+
+.glow-emerald-hover {
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+.glow-emerald-hover:hover {
+  box-shadow: 0 0 0 1px rgba(0, 200, 83, 0.35), 0 24px 70px -18px rgba(0, 200, 83, 0.3);
+  transform: translateY(-4px);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(90deg, var(--gold-soft), var(--gold) 60%, #b8912b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--line-strong), transparent);
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.35);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--matte-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--charcoal-2);
+  border-radius: 8px;
+  border: 2px solid var(--matte-black);
+}
+
+@keyframes accordion-down {
+  from { height: 0; opacity: 0; }
+  to { height: var(--radix-accordion-content-height); opacity: 1; }
+}
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); opacity: 1; }
+  to { height: 0; opacity: 0; }
+}
+.animate-accordion-down {
+  animation: accordion-down 0.3s ease-out;
+}
+.animate-accordion-up {
+  animation: accordion-up 0.25s ease-out;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-14px); }
+}
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+.animate-float-slow-delay {
+  animation: float-slow 6s ease-in-out infinite;
+  animation-delay: 1.5s;
+}
+
+/* ── Hero desktop min-height ─────────────────────────────────────────────── */
+/* ID beats class, so this safely overrides min-h-screen at lg+.
+   max() ensures we fill the full viewport when taller than 820px. */
+@media (min-width: 1024px) {
+  #home {
+    min-height: max(820px, 100vh);
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  #home {
+    min-height: max(760px, 100vh);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

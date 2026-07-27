@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Male, lighter complexion -->
+  <circle cx="50" cy="50" r="50" fill="#18222E"/>
+  <!-- Short dark hair -->
+  <ellipse cx="50" cy="26" rx="19" ry="12" fill="#1A1008"/>
+  <!-- Head -->
+  <circle cx="50" cy="37" r="18" fill="#D4A98A"/>
+  <!-- Head over hair (clean forehead line) -->
+  <ellipse cx="50" cy="34" rx="18" ry="13" fill="#D4A98A"/>
+  <!-- Shoulders -->
+  <path d="M 18 100 C 18 72 33 65 50 65 C 67 65 82 72 82 100 Z" fill="#D4A98A"/>
+  <!-- Shirt collar -->
+  <path d="M 38 65 L 50 74 L 62 65" fill="#0E1820" opacity="0.45"/>
+</svg>
