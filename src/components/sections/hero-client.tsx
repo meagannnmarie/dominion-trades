@@ -24,15 +24,38 @@ const item: Variants = {
   },
 };
 
+function Testimonial({ className }: { className?: string }) {
+  return (
+    <div className={className}>
+      <div className="flex items-center gap-1 text-gold">
+        {Array.from({ length: 5 }).map((_, i) => (
+          <Star key={i} size={13} fill="currentColor" strokeWidth={0} />
+        ))}
+      </div>
+      <p className="mt-3 max-w-[46ch] text-[15px] leading-relaxed text-cream/75 md:text-[17px]">
+        &ldquo;{trustRow.quote}&rdquo;
+      </p>
+      <div className="mt-3">
+        <p className="text-[13px] font-semibold text-cream/90 md:text-[13.5px]">
+          &mdash; {trustRow.name}
+        </p>
+        <p className="mt-0.5 text-[11px] uppercase tracking-[0.18em] text-cream/40">
+          {trustRow.role}
+        </p>
+      </div>
+    </div>
+  );
+}
+
 export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
   return (
     <section
       id="home"
-      className="relative min-h-screen pt-[80px] pb-24 lg:pt-[80px] lg:pb-32"
+      className="relative pt-[80px] pb-24 lg:pb-32"
     >
-      {/* ── Hero background image — full section, cinematic ── */}
+      {/* ── Hero background image — desktop/tablet only ── */}
       {hasImage && (
-        <div className="absolute inset-0 -z-20 overflow-hidden">
+        <div className="absolute inset-0 -z-20 overflow-hidden hidden md:block">
           <Image
             src="/images/newhero.png"
             alt="Emond Franklin in a professional trading office"
@@ -41,13 +64,8 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
             sizes="100vw"
             className="object-cover"
             style={{
-              /* right bottom: anchors to the right edge and shows maximum
-                 bottom of the image — moves Emond as low as the crop allows.
-                 translateX shifts him 25px farther right; the 25px gap on the
-                 left falls inside the solid-black band of the existing gradient
-                 and the right overflow is clipped by overflow-hidden above. */
-              objectPosition: 'right bottom',
-              transform: 'translateX(25px) translateY(60px)',
+              objectPosition: "right bottom",
+              transform: "translateX(25px) translateY(60px)",
             }}
           />
         </div>
@@ -62,9 +80,9 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
         }}
       />
 
-      {/* ── Top gradient (mobile): black → transparent, so text stays readable ── */}
+      {/* ── Top gradient (tablet only): text stays readable ── */}
       <div
-        className="absolute inset-0 -z-10 pointer-events-none lg:hidden"
+        className="absolute inset-0 -z-10 pointer-events-none hidden md:block lg:hidden"
         style={{
           background:
             "linear-gradient(to bottom, #050505 18%, rgba(5,5,5,0.88) 38%, rgba(5,5,5,0.45) 65%, transparent 100%)",
@@ -91,7 +109,7 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
 
           <motion.h1
             variants={item}
-            className="mt-6 font-display text-[40px] font-bold leading-[1.08] tracking-tight text-cream sm:text-[52px] lg:text-[56px]"
+            className="mt-5 font-display text-[48px] font-bold leading-[1.06] tracking-tight text-cream sm:text-[52px] lg:mt-6 lg:text-[56px] lg:leading-[1.08]"
           >
             Elevate Your Trading.
             <br />
@@ -100,17 +118,22 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
 
           <motion.p
             variants={item}
-            className="mt-6 max-w-[52ch] text-[16px] leading-relaxed text-cream/60"
+            className="mt-5 text-[18px] leading-[1.6] text-cream/60 lg:mt-6 lg:max-w-[52ch] lg:text-[16px] lg:leading-relaxed"
           >
             Join a professional trading community focused on education, discipline, consistency, and long-term success.
             Get live trade alerts, market insights, mentorship, and access to an exclusive community built for traders
             who want to improve.
           </motion.p>
 
-          <motion.div variants={item} className="mt-9 flex flex-wrap items-center gap-4">
+          {/* ── Buttons: stacked on mobile, row on md+ ── */}
+          <motion.div
+            variants={item}
+            className="mt-7 flex flex-col gap-3 md:flex-row md:flex-wrap md:items-center md:gap-4"
+          >
             <Button
               variant="gold"
               size="lg"
+              className="w-full max-w-[390px] h-[60px] md:w-auto md:h-13 md:max-w-none"
               onClick={() => window.open(site.whopUrl, "_blank")}
             >
               Join Community
@@ -118,38 +141,67 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
             <Button
               variant="outline"
               size="lg"
+              className="w-full max-w-[390px] h-[60px] md:w-auto md:h-13 md:max-w-none"
               onClick={() => window.open(site.bookingUrl, "_blank", "noopener,noreferrer")}
             >
               Book Your 3-Hour Class
             </Button>
           </motion.div>
 
-          <motion.div variants={item} className="mt-8 flex flex-wrap gap-x-6 gap-y-3">
+          {/* ── Feature pills: single column on mobile, wrap on md+ ── */}
+          <motion.div
+            variants={item}
+            className="mt-6 grid grid-cols-1 gap-y-2.5 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-3 md:flex md:flex-wrap md:gap-x-6 md:gap-y-3"
+          >
             {heroFeaturePills.map((pill) => (
               <span key={pill} className="flex items-center gap-2 text-[13px] text-cream/55">
-                <Check size={14} className="text-emerald" />
+                <Check size={14} className="text-emerald shrink-0" />
                 {pill}
               </span>
             ))}
           </motion.div>
 
+          {/* ── Testimonial — desktop/tablet only (md+) ── */}
           <motion.div
             variants={item}
-            className="mt-10 border-t border-line pt-6"
+            className="hidden md:block mt-10 border-t border-line pt-6"
           >
-            <div className="flex items-center gap-1 text-gold">
-              {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} size={13} fill="currentColor" strokeWidth={0} />
-              ))}
-            </div>
-            <p className="mt-3 max-w-[46ch] text-[17px] leading-relaxed text-cream/75">
-              &ldquo;{trustRow.quote}&rdquo;
-            </p>
-            <div className="mt-3">
-              <p className="text-[13.5px] font-semibold text-cream/90">&mdash; {trustRow.name}</p>
-              <p className="mt-0.5 text-[11px] uppercase tracking-[0.18em] text-cream/40">{trustRow.role}</p>
-            </div>
+            <Testimonial />
           </motion.div>
+        </motion.div>
+
+        {/* ── Mobile hero image — below features, mobile only ── */}
+        {hasImage && (
+          <motion.div
+            variants={item}
+            className="relative mt-8 md:hidden overflow-hidden rounded-none"
+            style={{ height: "410px" }}
+          >
+            {/* gradient blends top of image into section bg */}
+            <div
+              className="absolute inset-x-0 top-0 h-16 z-10 pointer-events-none"
+              style={{
+                background: "linear-gradient(to bottom, #050505 0%, transparent 100%)",
+              }}
+            />
+            <Image
+              src="/images/newhero.png"
+              alt="Emond Franklin in a professional trading office"
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover"
+              style={{ objectPosition: "72% center" }}
+            />
+          </motion.div>
+        )}
+
+        {/* ── Testimonial — mobile only, below image ── */}
+        <motion.div
+          variants={item}
+          className="md:hidden mt-6 border-t border-line pt-6 pb-8"
+        >
+          <Testimonial />
         </motion.div>
       </div>
     </section>

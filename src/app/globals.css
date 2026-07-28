@@ -131,17 +131,20 @@ h1, h2, h3, h4 {
   animation-delay: 1.5s;
 }
 
-/* ── Hero desktop min-height ─────────────────────────────────────────────── */
-/* ID beats class, so this safely overrides min-h-screen at lg+.
-   max() ensures we fill the full viewport when taller than 820px. */
-@media (min-width: 1024px) {
+/* ── Hero min-height ─────────────────────────────────────────────────────── */
+@media (max-width: 767px) {
   #home {
-    min-height: max(820px, 100vh);
+    min-height: auto;
   }
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   #home {
     min-height: max(760px, 100vh);
+  }
+}
+@media (min-width: 1024px) {
+  #home {
+    min-height: max(820px, 100vh);
   }
 }
 
