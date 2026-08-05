@@ -55,7 +55,7 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
     >
       {/* ── Hero background image — desktop/tablet only ── */}
       {hasImage && (
-        <div className="absolute inset-0 -z-20 overflow-hidden hidden md:block">
+        <div className="hero-bg-wrap absolute inset-0 -z-20 overflow-hidden hidden md:block">
           <Image
             src="/images/newhero.png"
             alt="Emond Franklin in a professional trading office"
@@ -109,7 +109,7 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
 
           <motion.h1
             variants={item}
-            className="mt-5 font-display text-[48px] font-bold leading-[1.06] tracking-tight text-cream sm:text-[52px] lg:mt-6 lg:text-[56px] lg:leading-[1.08]"
+            className="hero-headline mt-5 font-display text-[48px] font-bold leading-[1.06] tracking-tight text-cream sm:text-[52px] lg:mt-6 lg:text-[56px] lg:leading-[1.08]"
           >
             Elevate Your Trading.
             <br />
@@ -118,7 +118,7 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
 
           <motion.p
             variants={item}
-            className="mt-5 text-[18px] leading-[1.6] text-cream/60 lg:mt-6 lg:max-w-[52ch] lg:text-[16px] lg:leading-relaxed"
+            className="hero-body mt-5 text-[18px] leading-[1.6] text-cream/60 lg:mt-6 lg:max-w-[52ch] lg:text-[16px] lg:leading-relaxed"
           >
             Join a professional trading community focused on education, discipline, consistency, and long-term success.
             Get live trade alerts, market insights, mentorship, and access to an exclusive community built for traders
@@ -128,7 +128,7 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
           {/* ── Buttons: stacked on mobile, row on md+ ── */}
           <motion.div
             variants={item}
-            className="mt-7 flex flex-col gap-3 md:flex-row md:flex-wrap md:items-center md:gap-4"
+            className="hero-ctas mt-7 flex flex-col gap-3 md:flex-row md:flex-wrap md:items-center md:gap-4"
           >
             <Button
               variant="gold"
@@ -148,10 +148,19 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
             </Button>
           </motion.div>
 
+          <motion.p
+            variants={item}
+            className="mt-3 max-w-[390px] text-center text-[11.5px] leading-relaxed text-cream/55 md:max-w-sm"
+          >
+            <span className="font-bold text-gold">Booking Notice:</span>{" "}
+            Full payment is required to reserve your 3-hour private trading session. Payment can be sent via Zelle to{" "}
+            <span className="font-bold text-cream/80">emondfranklin@gmail.com</span>. Your reservation is not confirmed until payment has been received.
+          </motion.p>
+
           {/* ── Feature pills: single column on mobile, wrap on md+ ── */}
           <motion.div
             variants={item}
-            className="mt-6 grid grid-cols-1 gap-y-2.5 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-3 md:flex md:flex-wrap md:gap-x-6 md:gap-y-3"
+            className="hero-pills mt-6 grid grid-cols-1 gap-y-2.5 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-3 md:flex md:flex-wrap md:gap-x-6 md:gap-y-3"
           >
             {heroFeaturePills.map((pill) => (
               <span key={pill} className="flex items-center gap-2 text-[13px] text-cream/55">
@@ -164,7 +173,7 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
           {/* ── Testimonial — desktop/tablet only (md+) ── */}
           <motion.div
             variants={item}
-            className="hidden md:block mt-10 border-t border-line pt-6"
+            className="hero-testimonial hidden md:block mt-10 border-t border-line pt-6"
           >
             <Testimonial />
           </motion.div>

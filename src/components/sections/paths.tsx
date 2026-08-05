@@ -89,6 +89,25 @@ export function Paths() {
                   >
                     {p.cta}
                   </Button>
+
+                  {p.ctaHref === "booking" && (
+                    <div className="mt-5 space-y-2.5 text-center text-[11.5px] leading-relaxed text-cream/60">
+                      <p>
+                        <span className="font-bold text-gold">Booking Policy:</span>{" "}
+                        Full payment is required to reserve your 3-hour private trading session. Your reservation is not confirmed until payment has been received.
+                      </p>
+                      <p>
+                        Payment can be sent via Zelle to{" "}
+                        <span className="font-bold text-cream/80">emondfranklin@gmail.com</span>.
+                      </p>
+                      <p>
+                        Please include your full name and &ldquo;3-Hour Private Trading Class&rdquo; in the payment memo.
+                      </p>
+                      <p>
+                        Any booking without completed payment will be canceled, and the reserved time will be made available to other members.
+                      </p>
+                    </div>
+                  )}
                 </motion.div>
               </Reveal>
             );

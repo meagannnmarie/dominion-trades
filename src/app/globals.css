@@ -148,6 +148,51 @@ h1, h2, h3, h4 {
   }
 }
 
+/* ── 1920×1080 desktop-only spacing optimization ─────────────────────────
+   Targets wide displays (≥1400 px CSS width) whose viewport height sits in
+   the 880–1080 px window — i.e. standard 1080p monitors with browser chrome.
+   All other breakpoints (mobile, tablet, laptop, 1440p+, ultrawide) are
+   untouched.                                                                */
+@media (min-width: 1400px) and (min-height: 880px) and (max-height: 1080px) {
+  /* Reduce hero section height ~12% */
+  #home {
+    min-height: max(740px, 88vh);
+    padding-bottom: 5rem;
+  }
+
+  /* Scale Emond down ~10%, anchored to right-bottom so his position holds */
+  .hero-bg-wrap img {
+    transform-origin: right bottom;
+    transform: translateX(25px) translateY(60px) scale(0.9) !important;
+  }
+
+  /* Tighten headline top gap */
+  .hero-headline {
+    margin-top: 0.875rem;
+  }
+
+  /* Tighten body copy top gap */
+  .hero-body {
+    margin-top: 0.875rem;
+  }
+
+  /* Tighten CTA buttons top gap */
+  .hero-ctas {
+    margin-top: 1.25rem;
+  }
+
+  /* Tighten feature pills top gap */
+  .hero-pills {
+    margin-top: 0.875rem;
+  }
+
+  /* Pull testimonial up; show more of the next section */
+  .hero-testimonial {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
