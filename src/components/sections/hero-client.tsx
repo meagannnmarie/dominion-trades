@@ -150,11 +150,12 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
 
           <motion.p
             variants={item}
-            className="mt-3 max-w-[390px] text-center text-[11.5px] leading-relaxed text-cream/55 md:max-w-sm"
+            className="mt-3 max-w-[390px] text-center text-[12px] leading-relaxed text-cream/55 md:max-w-sm"
           >
-            <span className="font-bold text-gold">Booking Notice:</span>{" "}
-            Full payment is required to reserve your 3-hour private trading session. Payment can be sent via Zelle to{" "}
-            <span className="font-bold text-cream/80">emondfranklin@gmail.com</span>. Your reservation is not confirmed until payment has been received.
+            <span className="font-semibold text-gold">$500 Private Trading Class</span>{" "}
+            • Full payment is required to reserve your session. Payment can be sent via{" "}
+            <span className="font-medium text-cream">Zelle</span> to{" "}
+            <span className="font-medium text-cream">emondfranklin@gmail.com</span>. Reservations are not confirmed until payment is received. Unpaid bookings will be canceled.
           </motion.p>
 
           {/* ── Feature pills: single column on mobile, wrap on md+ ── */}
