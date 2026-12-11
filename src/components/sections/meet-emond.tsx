@@ -4,7 +4,7 @@ import { MeetEmondClient } from "./meet-emond-client";
 
 export function MeetEmond() {
   const hasImage = fs.existsSync(
-    path.join(process.cwd(), "public/images/meetmepic.png")
+    path.join(process.cwd(), "public/images/emond-new.png")
   );
   return <MeetEmondClient hasImage={hasImage} />;
 }
