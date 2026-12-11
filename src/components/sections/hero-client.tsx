@@ -61,7 +61,8 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
             alt="Emond, founder and lead mentor of Dominion Trades"
             fill
             priority
-            sizes="55vw"
+            quality={90}
+            sizes="(min-width: 1024px) 90vw, 100vw"
             className="object-cover"
             style={{ objectPosition: "right center" }}
           />

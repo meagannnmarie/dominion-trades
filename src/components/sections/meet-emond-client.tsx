@@ -9,7 +9,7 @@ export function MeetEmondClient({ hasImage }: { hasImage: boolean }) {
   return (
     <section id="results" className="relative py-28">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
-        <div className="grid items-center gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
+        <div className="grid items-start gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
           <Reveal y={30}>
             <div className="relative mx-auto aspect-[3/4] w-full max-w-[420px] overflow-hidden rounded-2xl border border-line-strong bg-gradient-to-b from-charcoal to-matte-black">
               {hasImage ? (
