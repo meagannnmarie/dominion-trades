@@ -8,7 +8,7 @@ import { site } from "@/lib/site-config";
 export function FinalCTA() {
   return (
     <section className="relative overflow-hidden py-32">
-      <div className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.14),transparent_65%)]" />
+      <div className="absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_center,rgba(0,230,57,0.14),transparent_65%)]" />
       <CandlestickBackground
         className="pointer-events-none absolute inset-x-0 bottom-0 h-[220px] -z-10"
         opacity={0.07}

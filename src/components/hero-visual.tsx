@@ -37,7 +37,7 @@ export function HeroVisual({ hasImage }: { hasImage: boolean }) {
 
 function PlaceholderOfficeScene() {
   return (
-    <div className="relative flex h-full w-full items-end justify-center bg-[radial-gradient(circle_at_50%_20%,rgba(212,175,55,0.14),transparent_55%)]">
+    <div className="relative flex h-full w-full items-end justify-center bg-[radial-gradient(circle_at_50%_20%,rgba(0,230,57,0.14),transparent_55%)]">
       <div className="absolute inset-6 grid grid-cols-3 gap-3 opacity-25">
         {Array.from({ length: 6 }).map((_, i) => (
           <div
@@ -52,11 +52,11 @@ function PlaceholderOfficeScene() {
         className="relative h-[88%] w-auto opacity-90"
         fill="none"
       >
-        <ellipse cx="100" cy="60" rx="34" ry="38" fill="#1c1c1c" stroke="#d4af37" strokeOpacity="0.35" />
+        <ellipse cx="100" cy="60" rx="34" ry="38" fill="#071A0D" stroke="#00E639" strokeOpacity="0.35" />
         <path
           d="M40 320 C40 220 60 170 100 170 C140 170 160 220 160 320 Z"
-          fill="#141414"
-          stroke="#d4af37"
+          fill="#050905"
+          stroke="#00E639"
           strokeOpacity="0.35"
         />
       </svg>

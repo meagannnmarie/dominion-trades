@@ -40,7 +40,7 @@ export function Paths() {
                   )}
                 >
                   {isFeatured && (
-                    <span className="absolute -top-3 left-8 rounded-full bg-gradient-to-r from-gold-soft to-gold px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#1a1400]">
+                    <span className="absolute -top-3 left-8 rounded-full bg-gradient-to-r from-gold-soft to-gold px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-[#021005]">
                       Most Popular
                     </span>
                   )}

@@ -12,11 +12,11 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 
 const variantStyles: Record<Variant, string> = {
   gold:
-    "bg-gradient-to-r from-[var(--gold-soft)] to-[var(--gold)] text-[#1a1400] font-semibold hover:brightness-110 shadow-[0_8px_30px_-10px_rgba(212,175,55,0.5)]",
+    "bg-gradient-to-r from-[var(--gold-soft)] to-[var(--gold)] text-[#021005] font-semibold hover:brightness-110 shadow-[0_8px_30px_-10px_rgba(0,230,57,0.5)]",
   outline:
     "border border-line-strong text-cream hover:border-gold/60 hover:text-gold bg-transparent",
   emerald:
-    "bg-emerald text-[#03150a] font-semibold hover:brightness-110 shadow-[0_8px_30px_-10px_rgba(0,200,83,0.5)]",
+    "bg-emerald text-[#021005] font-semibold hover:brightness-110 shadow-[0_8px_30px_-10px_rgba(0,230,57,0.5)]",
   ghost: "text-cream/80 hover:text-cream",
 };
 
@@ -31,7 +31,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       <button
         ref={ref}
         className={cn(
-          "inline-flex items-center justify-center gap-2 rounded-full whitespace-nowrap transition-all duration-300 ease-out tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold/60 focus-visible:ring-offset-2 focus-visible:ring-offset-matte-black disabled:opacity-50 disabled:pointer-events-none",
+          "inline-flex items-center justify-center gap-2 rounded-full whitespace-nowrap transition-all duration-300 ease-out tracking-wide focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald/60 focus-visible:ring-offset-2 focus-visible:ring-offset-matte-black disabled:opacity-50 disabled:pointer-events-none",
           variantStyles[variant],
           sizeStyles[size],
           className

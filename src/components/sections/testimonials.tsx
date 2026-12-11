@@ -34,7 +34,7 @@ export function Testimonials() {
         className="pointer-events-none absolute inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(ellipse at 50% 40%, rgba(212,175,55,0.06) 0%, transparent 65%)",
+            "radial-gradient(ellipse at 50% 40%, rgba(0,230,57,0.06) 0%, transparent 65%)",
         }}
       />
 
@@ -65,7 +65,7 @@ export function Testimonials() {
                 className="glass-strong flex h-full flex-col rounded-2xl border border-gold/20 p-8"
                 style={{
                   boxShadow:
-                    "0 0 0 1px rgba(212,175,55,0.08), 0 8px 40px -12px rgba(0,0,0,0.55)",
+                    "0 0 0 1px rgba(0,230,57,0.08), 0 8px 40px -12px rgba(0,0,0,0.55)",
                 }}
               >
                 {/* Gold quote icon */}
@@ -110,7 +110,7 @@ export function Testimonials() {
               backdropFilter: "blur(20px)",
               WebkitBackdropFilter: "blur(20px)",
               boxShadow:
-                "0 0 0 1px rgba(212,175,55,0.14), 0 24px 70px -20px rgba(212,175,55,0.15)",
+                "0 0 0 1px rgba(0,230,57,0.14), 0 24px 70px -20px rgba(0,230,57,0.15)",
             }}
           >
             <h3 className="font-display text-[28px] font-bold tracking-tight text-cream sm:text-[34px]">

@@ -49,7 +49,7 @@ export function CandlestickBackground({
       >
         {candles.map((c, i) => {
           const x = i * slot + slot / 2;
-          const color = c.up ? "#00c853" : "#8a8a8a";
+          const color = c.up ? "#00E639" : "#8a8a8a";
           const bodyTop = height - Math.max(c.open, c.close) * 2;
           const bodyBottom = height - Math.min(c.open, c.close) * 2;
           const wickTop = height - c.high * 2;

@@ -53,20 +53,17 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
       id="home"
       className="relative pt-[80px] pb-24 lg:pb-32"
     >
-      {/* ── Hero background image — desktop/tablet only ── */}
+      {/* ── Hero image — right 55% of hero, desktop/tablet only ── */}
       {hasImage && (
-        <div className="hero-bg-wrap absolute inset-0 -z-20 overflow-hidden hidden md:block">
+        <div className="hero-bg-wrap absolute inset-y-0 right-0 -z-20 overflow-hidden hidden md:block" style={{ width: "55%" }}>
           <Image
-            src="/images/newhero.png"
-            alt="Emond Franklin in a professional trading office"
+            src="/images/Doomhero.png"
+            alt="Emond, founder and lead mentor of Dominion Trades"
             fill
             priority
-            sizes="100vw"
+            sizes="55vw"
             className="object-cover"
-            style={{
-              objectPosition: "right bottom",
-              transform: "translateX(25px) translateY(60px)",
-            }}
+            style={{ objectPosition: "right center" }}
           />
         </div>
       )}
@@ -195,13 +192,13 @@ export function HeroSectionClient({ hasImage }: { hasImage: boolean }) {
               }}
             />
             <Image
-              src="/images/newhero.png"
-              alt="Emond Franklin in a professional trading office"
+              src="/images/Doomhero.png"
+              alt="Emond, founder and lead mentor of Dominion Trades"
               fill
               priority
               sizes="100vw"
               className="object-cover"
-              style={{ objectPosition: "72% center" }}
+              style={{ objectPosition: "center 0%" }}
             />
           </motion.div>
         )}

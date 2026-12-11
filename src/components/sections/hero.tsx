@@ -4,7 +4,7 @@ import { HeroSectionClient } from "./hero-client";
 
 export function Hero() {
   const hasImage = fs.existsSync(
-    path.join(process.cwd(), "public/images/hero.png")
+    path.join(process.cwd(), "public/images/Doomhero.png")
   );
   return <HeroSectionClient hasImage={hasImage} />;
 }

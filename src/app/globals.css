@@ -2,12 +2,12 @@
 
 :root {
   --matte-black: #050505;
-  --charcoal: #111111;
-  --charcoal-2: #17171a;
-  --gold: #d4af37;
-  --gold-soft: #e8cd7a;
+  --charcoal: #080D09;
+  --charcoal-2: #0D1A0F;
+  --gold: #00E639;
+  --gold-soft: #39FF14;
   --white: #f8f8f8;
-  --emerald: #00c853;
+  --emerald: #00E639;
   --line: rgba(248, 248, 248, 0.08);
   --line-strong: rgba(248, 248, 248, 0.14);
 }
@@ -42,28 +42,28 @@ h1, h2, h3, h4 {
 }
 
 .glass {
-  background: rgba(17, 17, 17, 0.55);
+  background: rgba(8, 13, 9, 0.55);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border: 1px solid var(--line);
 }
 
 .glass-strong {
-  background: rgba(17, 17, 17, 0.78);
+  background: rgba(8, 13, 9, 0.78);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid var(--line-strong);
 }
 
 .glow-gold {
-  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.25), 0 20px 60px -20px rgba(212, 175, 55, 0.35);
+  box-shadow: 0 0 0 1px rgba(0, 230, 57, 0.25), 0 20px 60px -20px rgba(0, 230, 57, 0.35);
 }
 
 .glow-gold-hover {
   transition: box-shadow 0.4s ease, transform 0.4s ease;
 }
 .glow-gold-hover:hover {
-  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.4), 0 24px 70px -18px rgba(212, 175, 55, 0.45);
+  box-shadow: 0 0 0 1px rgba(0, 230, 57, 0.4), 0 24px 70px -18px rgba(0, 230, 57, 0.45);
   transform: translateY(-4px);
 }
 
@@ -71,12 +71,12 @@ h1, h2, h3, h4 {
   transition: box-shadow 0.4s ease, transform 0.4s ease;
 }
 .glow-emerald-hover:hover {
-  box-shadow: 0 0 0 1px rgba(0, 200, 83, 0.35), 0 24px 70px -18px rgba(0, 200, 83, 0.3);
+  box-shadow: 0 0 0 1px rgba(0, 230, 57, 0.35), 0 24px 70px -18px rgba(0, 230, 57, 0.3);
   transform: translateY(-4px);
 }
 
 .text-gradient-gold {
-  background: linear-gradient(90deg, var(--gold-soft), var(--gold) 60%, #b8912b);
+  background: linear-gradient(90deg, var(--gold-soft), var(--gold) 60%, #008C35);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -88,7 +88,7 @@ h1, h2, h3, h4 {
 }
 
 ::selection {
-  background: rgba(212, 175, 55, 0.35);
+  background: rgba(0, 230, 57, 0.35);
   color: #fff;
 }
 

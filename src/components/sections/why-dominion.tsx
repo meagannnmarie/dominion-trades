@@ -24,7 +24,7 @@ export function WhyDominion() {
             return (
               <Reveal key={f.title} delay={i * 0.08}>
                 <motion.div
-                  whileHover={{ y: -5, borderColor: "rgba(212,175,55,0.35)" }}
+                  whileHover={{ y: -5, borderColor: "rgba(0,230,57,0.35)" }}
                   className="glass flex h-full flex-col items-start rounded-xl border border-line p-6 transition-colors"
                 >
                   <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gold/10 text-gold">

@@ -14,20 +14,20 @@ export function MeetEmondClient({ hasImage }: { hasImage: boolean }) {
             <div className="relative mx-auto aspect-[3/4] w-full max-w-[420px] overflow-hidden rounded-2xl border border-line-strong bg-gradient-to-b from-charcoal to-matte-black">
               {hasImage ? (
                 <Image
-                  src="/images/meetmepic.png"
+                  src="/images/emond-new.png"
                   alt="Emond, founder and lead mentor of Dominion Trades"
                   fill
                   className="object-cover"
                   style={{ objectPosition: 'center center' }}
                 />
               ) : (
-                <div className="flex h-full w-full flex-col items-center justify-end bg-[radial-gradient(circle_at_50%_25%,rgba(212,175,55,0.12),transparent_55%)] pb-6">
+                <div className="flex h-full w-full flex-col items-center justify-end bg-[radial-gradient(circle_at_50%_25%,rgba(0,230,57,0.12),transparent_55%)] pb-6">
                   <svg viewBox="0 0 200 320" className="h-[80%] w-auto opacity-90" fill="none">
-                    <ellipse cx="100" cy="60" rx="32" ry="36" fill="#1c1c1c" stroke="#d4af37" strokeOpacity="0.35" />
+                    <ellipse cx="100" cy="60" rx="32" ry="36" fill="#071A0D" stroke="#00E639" strokeOpacity="0.35" />
                     <path
                       d="M42 320 C42 224 62 176 100 176 C138 176 158 224 158 320 Z"
-                      fill="#141414"
-                      stroke="#d4af37"
+                      fill="#050905"
+                      stroke="#00E639"
                       strokeOpacity="0.35"
                     />
                   </svg>
